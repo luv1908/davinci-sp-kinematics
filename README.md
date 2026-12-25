@@ -25,6 +25,8 @@ This project implements a simplified educational kinematic model inspired by the
 - **Trajectory analysis:** computation and visualization of joint position, velocity, and acceleration profiles.
 - **3D simulation:** visualization and animation of the robot and operating table using MATLAB graphics.
 
+https://github.com/luv1908/davinci-sp-kinematics/raw/main/videoDaVinciSP.mp4
+
 ## Repository Contents
 
 | File | Description |
